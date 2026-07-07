@@ -1,4 +1,4 @@
-Looking for a smarter way to trade and save? **Think Capital** is a prop trading firm that offers funded trading accounts, structured evaluation programs, and opportunities for traders to scale their capital through disciplined performance. You can now get an **exclusive 25% discount** by using the promo code: **INVEST** when you register or purchase a challenge.
+Looking for a smarter way to trade and save? **Think Capital** is a prop trading firm that offers funded trading accounts, structured evaluation programs, and opportunities for traders to scale their capital through disciplined performance. You can now get an **exclusive 25% discount** by using the promo code: **INVEST** when you register or purchase a challenge!
 
 💎 **Why Choose Think Capital?**
 Think Capital is known for its trader-focused funding structure, transparent evaluation process, and flexible account options designed to help traders grow consistently over time.
